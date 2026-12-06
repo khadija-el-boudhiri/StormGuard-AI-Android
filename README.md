@@ -39,7 +39,7 @@ L'application est articulée autour de quatre Activités principales :
 
 ---
 
-## 3. Technologies et Concepts du Cours Appliqués
+## 3. Technologies et Concepts Appliqués
 
 | Notions du Cours / AndroidX | Utilisation & Justification dans StormGuard AI |
 |---|---|

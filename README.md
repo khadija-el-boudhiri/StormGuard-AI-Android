@@ -1,7 +1,6 @@
 # StormGuard AI — Application Android de Prévisions et d'Alertes Météorologiques Extrêmes
 
 > **Projet Universitaire — Module Développement Mobile Android (Java / XML)**  
-> **Réalisé par :** Khadija El Boudhiri  
 > **Filière :** Intelligence Artificielle et Data Science (EMSI — 4ème année)
 
 ---

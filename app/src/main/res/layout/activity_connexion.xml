@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background orageux -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/fond_orage"
+        android:scaleType="centerCrop"
+        android:contentDescription="@null" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Nom de l'application -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:gravity="end|center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="StormGuard"
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="IA"
+                android:textColor="#FFC098"
+                android:textSize="20sp"
+                android:textStyle="bold|italic" />
+
+        </LinearLayout>
+
+        <!-- Titre -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bienvenue"
+            android:textSize="34sp"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Connectez-vous et choisissez votre zone météo."
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="6dp" />
+
+        <!-- Formulaire de connexion -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#BA263739"
+            android:padding="18dp"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Vos informations"
+                android:textSize="20sp"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold" />
+
+            <!-- Nom -->
+            <EditText
+                android:id="@+id/editNom"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Nom"
+                android:inputType="textPersonName"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#D1DADB"
+                android:background="#B02A3B3D"
+                android:padding="12dp"
+                android:layout_marginTop="12dp" />
+
+            <!-- Prénom -->
+            <EditText
+                android:id="@+id/editPrenom"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Prénom"
+                android:inputType="textPersonName"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#D1DADB"
+                android:background="#B02A3B3D"
+                android:padding="12dp"
+                android:layout_marginTop="10dp" />
+
+            <!-- Sélection de l'État -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="État américain"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="16dp" />
+
+            <Spinner
+                android:id="@+id/spinnerEtat"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:backgroundTint="#FFFFFF"
+                android:layout_marginTop="8dp" />
+
+            <!-- Ville -->
+            <EditText
+                android:id="@+id/editVille"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:hint="Ville"
+                android:inputType="text"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                android:textColorHint="#D1DADB"
+                android:background="#B02A3B3D"
+                android:padding="12dp"
+                android:layout_marginTop="10dp" />
+
+            <!-- Bouton Continuer -->
+            <Button
+                android:id="@+id/btnContinuer"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Continuer"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#142326"
+                app:backgroundTint="#FFC098"
+                android:layout_marginTop="18dp" />
+
+        </LinearLayout>
+
+        <!-- Espace restant -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+
+</FrameLayout>

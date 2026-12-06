@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">StormGuard AI</string>
+    <string name="title_official_alerts">Alertes météo</string>
+    <string name="title_alert_details">Détails de l\'alerte</string>
+    <string name="title_ai_assistant">Assistant IA</string>
+    <string name="subtitle_ai_assistant">Votre assistant météo</string>
+    <string name="badge_demo_mode">MODE DÉMO</string>
+    <string name="section_other_alerts">Autres alertes</string>
+    <string name="button_see_details">Voir les détails</string>
+    <string name="button_ask_ai">Assistant IA</string>
+    <string name="button_ask_ai_with_context">Demander à l\'Assistant IA</string>
+    <string name="label_followed_alert">Alerte suivie</string>
+    <string name="hint_ask_question">Posez votre question...</string>
+    <string name="chip_forecast_6h">Prévisions 6 h</string>
+    <string name="chip_understand_alert">Comprendre l\'alerte</string>
+    <string name="chip_precautions">Consignes &amp; précautions</string>
+
+    <string name="menu_mark_as_read">Marquer comme lu</string>
+    <string name="menu_view_details">Voir les détails</string>
+    <string name="menu_open_ai_assistant">Ouvrir l\'assistant IA</string>
+    <string name="menu_demo_notification">Déclencher notification démo</string>
+    <string name="menu_clear_chat">Effacer la conversation</string>
+    <string name="menu_user_profile">Profil utilisateur</string>
+
+    <string name="section_forecast_6h">Prévisions sur les 6 prochaines heures</string>
+    <string name="section_precautions">Consignes de sécurité &amp; précautions</string>
+
+    <string name="profile_title">Profil</string>
+    <string name="profile_last_name">Nom</string>
+    <string name="profile_first_name">Prénom</string>
+    <string name="profile_state">État</string>
+    <string name="profile_city">Ville</string>
+    <string name="profile_save">Enregistrer</string>
+    <string name="profile_notification_settings">Réglages des notifications</string>
+    <string name="profile_saved_success">Profil enregistré avec succès</string>
+</resources>

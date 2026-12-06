@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- StormGuard Dark Theme Palette -->
+    <color name="bg_dark_start">#091017</color>
+    <color name="bg_dark_center">#111D28</color>
+    <color name="bg_dark_end">#1D2A38</color>
+
+    <!-- Card & Panel Backgrounds -->
+    <color name="card_background">#D9152230</color>
+    <color name="card_background_solid">#152230</color>
+    <color name="card_stroke">#334B61</color>
+    <color name="card_stroke_severe">#E65C40</color>
+    <color name="card_stroke_extreme">#FF3B30</color>
+
+    <!-- Severity Colors -->
+    <color name="severity_extreme_text">#FF453A</color>
+    <color name="severity_severe_text">#FF6B4A</color>
+    <color name="severity_moderate_text">#FFB340</color>
+    <color name="severity_minor_text">#64D2FF</color>
+
+    <color name="badge_moderate_stroke">#FFB340</color>
+    <color name="badge_minor_stroke">#64D2FF</color>
+
+    <!-- Text Colors -->
+    <color name="text_title">#FFFFFF</color>
+    <color name="text_body">#D0D8E0</color>
+    <color name="text_muted">#8EA1B2</color>
+    <color name="text_hint">#5E7387</color>
+
+    <!-- Interactive Elements -->
+    <color name="button_outline_stroke">#4A657C</color>
+    <color name="button_outline_bg">#202A38</color>
+    <color name="accent_primary">#38ACEC</color>
+    <color name="chat_user_bg">#2C3C4E</color>
+    <color name="chat_assistant_bg">#182634</color>
+</resources>

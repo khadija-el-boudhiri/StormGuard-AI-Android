@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base dark gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#0A1118"
+                android:centerColor="#101B26"
+                android:endColor="#182736"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Lower warm sunset/storm glow overlay -->
+    <item android:top="300dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#00000000"
+                android:centerColor="#26C85A24"
+                android:endColor="#40803418"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

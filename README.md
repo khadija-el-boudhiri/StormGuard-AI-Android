@@ -121,7 +121,12 @@ com.example.meteo_projet
 
 ---
 
-## 7. Auteur
+## 7. Auteurs
 
-- **Khadija El Boudhiri** — Élève Ingénieure en IA & Data Science (EMSI).
-- Projet réalisé dans le cadre du module de Développement Mobile Android.
+- **Khadija El Boudhiri**
+- **Fatima Ezzahra Moujib**
+- **Soukaina Hasbi**
+
+Élèves ingénieures en Intelligence Artificielle et Data Science (EMSI).
+
+Projet réalisé en équipe dans le cadre du module de Développement Mobile Android.

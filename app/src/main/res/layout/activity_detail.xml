@@ -23,7 +23,7 @@
                     </LinearLayout>
                 </FrameLayout>
                 <LinearLayout android:orientation="vertical" android:padding="14dp" android:layout_width="match_parent" android:layout_height="wrap_content">
-                    <Button android:text="Ajouter aux favoris" style="@style/Action" android:enabled="false" android:id="@+id/favorite" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <Button android:text="Favoris" style="@style/Action" android:enabled="false" android:id="@+id/favorite" android:layout_width="match_parent" android:layout_height="wrap_content"/>
                     <Button android:text="Noter" style="@style/Action" android:background="@drawable/gold" android:textColor="#201200" android:layout_marginTop="10dp" android:id="@+id/rate" android:layout_width="match_parent" android:layout_height="wrap_content"/>
                     <TextView android:text="" android:textSize="14sp" android:textColor="#FFD065" android:gravity="center" android:padding="12dp" android:id="@+id/personal" android:layout_width="match_parent" android:layout_height="wrap_content"/>
                     <LinearLayout android:orientation="vertical" android:padding="15dp" android:background="@drawable/card" android:id="@+id/synopsis" android:layout_width="match_parent" android:layout_height="wrap_content">

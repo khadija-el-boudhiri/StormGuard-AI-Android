@@ -155,7 +155,7 @@ public class DetailActivity extends AppCompatActivity {
         state -> {
           favorite = state[0] == 1;
           rating = state[1];
-          put(R.id.favorite, favorite ? "Retirer des favoris" : "Ajouter aux favoris");
+          put(R.id.favorite, favorite ? "★ Retirer des favoris" : "☆ Ajouter aux favoris");
           setActionEnabled(R.id.favorite, true);
           setActionEnabled(R.id.rate, true);
           put(R.id.rate, rating > 0 ? "Modifier ma note" : "Noter");

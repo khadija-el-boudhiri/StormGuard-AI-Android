@@ -2,8 +2,6 @@
 
 CineVerse est une application Android de découverte de films et de séries. Ce mini-projet universitaire, réalisé par trois étudiantes, associe la recherche de titres à une bibliothèque personnelle enregistrée sur l’appareil.
 
-Le nom du dépôt, `StormGuard-AI-Android`, vient du projet précédent. Nous l’avons conservé pour garder le lien déjà communiqué à notre professeure. Le projet actuel est **CineVerse**.
-
 ## Fonctionnalités
 
 - Parcourir les films et les séries populaires, puis rechercher un titre par catégorie.
@@ -15,7 +13,7 @@ Le nom du dépôt, `StormGuard-AI-Android`, vient du projet précédent. Nous l�
 
 ## Exécution dans Android Studio
 
-1. Dans Android Studio, choisir **File → Open** et ouvrir le dossier qui contient `settings.gradle`. Si le dépôt affiche encore StormGuard AI, sélectionner la branche `final-cineverse` avant la synchronisation.
+1. Dans Android Studio, choisir **File → Open** et ouvrir le dossier qui contient `settings.gradle`.
 2. Installer la plateforme Android SDK 35 et sélectionner le JDK 17 pour Gradle.
 3. Laisser Android Studio synchroniser le projet avec le wrapper Gradle 8.9 fourni. La première synchronisation peut nécessiter une connexion Internet.
 4. Sélectionner le module `app` et lancer **Run** sur un émulateur ou un appareil sous Android 7.0 (API 24) ou plus récent.

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#0B0B0D">
+    <androidx.appcompat.widget.Toolbar android:id="@+id/p2RatingToolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" android:background="#0D0D0F"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:background="@drawable/card" android:padding="12dp">
+                <ImageView android:id="@+id/p2RatingPoster" android:layout_width="80dp"
+                    android:layout_height="120dp" android:scaleType="centerCrop"
+                    android:importantForAccessibility="no"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:layout_marginStart="14dp" android:orientation="vertical">
+                    <TextView android:id="@+id/p2RatingTitle" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:textColor="#F6F4FC"
+                        android:textSize="20sp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/p2RatingType" android:layout_width="match_parent"
+                        android:layout_height="wrap_content" android:textColor="#FFD28F"
+                        android:layout_marginTop="8dp" android:textSize="14sp"/>
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="26dp" android:text="Votre note (1–5)"
+                android:textColor="#F6F4FC" android:textStyle="bold" android:textSize="18sp"/>
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:fillViewport="false">
+                <RatingBar android:id="@+id/p2RatingStars" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:numStars="5" android:stepSize="1"
+                    android:rating="0" android:progressTint="#FFD28F" android:saveEnabled="false"
+                    android:contentDescription="Note personnelle sur cinq"/>
+            </HorizontalScrollView>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="18dp" android:text="Votre avis (facultatif)"
+                android:textColor="#F6F4FC" android:textSize="18sp" android:textStyle="bold"/>
+            <EditText android:id="@+id/p2RatingComment" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="10dp"
+                android:background="@drawable/card" android:padding="14dp" android:minLines="4"
+                android:gravity="top|start" android:inputType="textMultiLine|textCapSentences"
+                android:hint="Écrivez votre avis..." android:textColorHint="#B9B9C0"
+                android:textColor="#FFFFFF" android:saveEnabled="false"/>
+            <ProgressBar android:id="@+id/p2RatingProgress" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:visibility="gone"
+                android:layout_gravity="center_horizontal" android:layout_marginTop="14dp"/>
+            <Button android:id="@+id/p2RatingSave" android:layout_width="match_parent"
+                android:layout_height="wrap_content" style="@style/Action"
+                android:layout_marginTop="20dp" android:text="Enregistrer"/>
+            <Button android:id="@+id/p2RatingRetry" android:layout_width="match_parent"
+                android:layout_height="wrap_content" style="@style/Action"
+                android:layout_marginTop="8dp" android:text="Réessayer" android:visibility="gone"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

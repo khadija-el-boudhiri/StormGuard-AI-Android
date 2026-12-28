@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cv_background"
+    android:orientation="vertical"
+    android:padding="16dp">
+    <EditText
+        android:id="@+id/edtSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/cv_search_hint"
+        android:inputType="text"
+        android:maxLines="1"
+        android:textColor="@color/cv_text"
+        android:textColorHint="@color/cv_secondary_text" />
+
+    <Spinner
+        android:id="@+id/spinnerSearchType"
+        android:layout_width="match_parent"
+        android:layout_height="48dp" />
+
+    <Button
+        android:id="@+id/btnSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/cv_search_btn"
+        android:textColor="@color/cv_text"
+        android:backgroundTint="@color/cv_primary" />
+    <ProgressBar
+        android:id="@+id/searchProgress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+    <TextView
+        android:id="@+id/searchMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:text="@string/cv_results"
+        android:textColor="@color/cv_text"
+        android:textSize="16sp" android:textStyle="bold" />
+    <Button
+        android:id="@+id/btnSearchRetry"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/cv_retry"
+        android:textColor="@color/cv_text"
+        android:backgroundTint="@color/cv_surface" android:visibility="gone" />
+    <ListView
+        android:id="@+id/listSearch"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>

@@ -1,0 +1,52 @@
+<resources>
+    <color name="cv_surface">#202020</color>
+    <color name="cv_primary">#A51936</color>
+    <color name="cv_text">#FFFFFF</color>
+    <color name="cv_secondary_text">#D0D0D0</color>
+    <string name="cv_search">Recherche</string>
+    <string name="cv_history">Historique</string>
+    <string name="cv_preferences">Préférences</string>
+    <string name="cv_search_hint">Rechercher un titre…</string>
+    <string name="cv_search_btn">Rechercher</string>
+    <string name="cv_retry">Réessayer</string>
+    <string name="cv_empty_query">Veuillez saisir un titre.</string>
+    <string name="cv_loading">Chargement…</string>
+    <string name="cv_results">Résultats</string>
+    <string name="cv_no_results">Aucun résultat.</string>
+    <string name="cv_search_error">Erreur de recherche. Veuillez réessayer.</string>
+    <string name="cv_last_visits">Dernières consultations</string>
+    <string name="cv_no_history">Aucune fiche consultée.</string>
+    <string name="cv_long_press">Appui long pour supprimer une consultation.</string>
+    <string name="cv_confirm">Confirmation</string>
+    <string name="cv_delete_question">Supprimer cette consultation ?</string>
+    <string name="cv_yes">Oui</string>
+    <string name="cv_cancel">Annuler</string>
+    <string name="cv_db_error">Erreur de base de données.</string>
+    <string name="cv_poster">Affiche</string>
+    <string name="cv_type_preferred">Type de contenu préféré</string>
+    <string name="cv_all">Tous</string>
+    <string name="cv_movies">Films</string>
+    <string name="cv_tv">Séries</string>
+    <string name="cv_genres">Genres préférés</string>
+    <string name="cv_genre_hint">Sélectionnez un ou plusieurs genres.</string>
+    <string name="cv_action">Action</string>
+    <string name="cv_comedy">Comédie</string>
+    <string name="cv_drama">Drame</string>
+    <string name="cv_scifi">Science-fiction</string>
+    <string name="cv_thriller">Thriller</string>
+    <string name="cv_animation">Animation</string>
+    <string name="cv_save">Enregistrer les préférences</string>
+    <string name="cv_reset">Réinitialiser</string>
+    <string name="cv_reset_question">Réinitialiser toutes les préférences ?</string>
+    <string name="cv_saved">Préférences enregistrées.</string>
+    <style name="Theme.CineVerse.Personne3" parent="Theme.AppCompat">
+
+        <item name="colorPrimary">@color/cv_primary</item>
+        <item name="colorPrimaryDark">@color/cv_background</item>
+        <item name="android:statusBarColor">@color/cv_background</item>
+        <item name="android:navigationBarColor">@color/cv_navigation</item>
+        <item name="colorAccent">@color/cv_accent</item>
+        <item name="android:windowBackground">@color/cv_background</item>
+
+    </style>
+</resources>

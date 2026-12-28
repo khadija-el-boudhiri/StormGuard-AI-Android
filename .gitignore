@@ -1,0 +1,29 @@
+# Android Studio et Gradle
+.gradle/
+.idea/
+*.iml
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Configuration locale, secrets et signatures
+local.properties
+tmdb.properties
+secrets.properties
+keystore.properties
+key.properties
+*.jks
+*.keystore
+*.p12
+.env
+.env.*
+
+# Fichiers generes
+*.apk
+*.aab
+*.apks
+*.log
+.DS_Store
+Thumbs.db

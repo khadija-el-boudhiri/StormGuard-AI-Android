@@ -1,0 +1,31 @@
+plugins { id 'com.android.application' }
+def props = new Properties()
+def privateFile = rootProject.file('tmdb.properties')
+if (privateFile.exists()) privateFile.withInputStream { props.load(it) }
+def local = rootProject.file('local.properties')
+if (local.exists()) local.withInputStream { props.load(it) }
+def key = props.getProperty('TMDB_API_KEY', '').trim()
+android {
+    namespace 'com.example.cineverse'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.example.cineverse'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        buildConfigField 'String', 'TMDB_API_KEY', groovy.json.JsonOutput.toJson(key)
+    }
+    buildFeatures { buildConfig true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.room:room-runtime:2.6.1'
+    annotationProcessor 'androidx.room:room-compiler:2.6.1'
+    implementation 'com.android.volley:volley:1.2.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+}

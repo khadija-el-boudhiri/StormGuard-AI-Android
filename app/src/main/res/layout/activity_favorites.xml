@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="#0B0B0D" android:orientation="vertical">
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/p2FavoritesToolbar" android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize" android:background="#0D0D0F"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"/>
+    <TextView android:id="@+id/p2FavoritesCount" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:padding="16dp"
+        android:text="Mes favoris" android:textColor="#F6F4FC" android:textStyle="bold"
+        android:textSize="20sp"/>
+    <ProgressBar android:id="@+id/p2FavoritesProgress" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_gravity="center_horizontal"
+        android:visibility="gone"/>
+    <TextView android:id="@+id/p2FavoritesEmpty" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:padding="24dp"
+        android:gravity="center" android:textColor="#C8C8CE" android:text="Aucun favori enregistré"
+        android:visibility="gone"/>
+    <ListView android:id="@+id/p2FavoritesList" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:padding="8dp"
+        android:clipToPadding="false" android:divider="@android:color/transparent"
+        android:dividerHeight="8dp"/>
+</LinearLayout>
